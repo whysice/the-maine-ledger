@@ -270,6 +270,10 @@
     "6": {
       "published": "2026-12-08",
       "title": "Issue № 6"
+    },
+    "7": {
+      "published": "2026-12-08",
+      "title": "Issue № 7"
     }
   },
   "items": [
@@ -660,6 +664,89 @@
       "bills": [],
       "record": "https://kennebec.gov/documents/commissioners/minutes/2026-11-03-Minutes.pdf",
       "summary": "On Nov. 3 the Kennebec County Commissioners approved, 3-0, a motion to move forward with a one-year renewal with CPS for the correctional facility’s medical and mental health contract."
+    },
+    {
+      "id": "gao-bop-natural-deaths",
+      "format": "investigation",
+      "topic": "health-treatment",
+      "topic_note": "Coin flip with Conditions and Safety: deaths, filed under the care reviews the report is about.",
+      "issue": 7,
+      "date": "2026-11-16",
+      "title": "GAO report lists 33 natural deaths at Petersburg from fiscal 2016 to 2025",
+      "url": "/issue/7#gao-bop-natural-deaths",
+      "place": "Federal Bureau of Prisons",
+      "system": "federal",
+      "facilities": [
+        "fcc-petersburg"
+      ],
+      "bills": [],
+      "record": "https://files.gao.gov/reports/GAO-27-108744/index.html",
+      "summary": "A Government Accountability Office report on deaths in Bureau of Prisons custody, published Nov. 16, lists 33 natural deaths at Petersburg from fiscal 2016 to 2025."
+    },
+    {
+      "id": "androscoggin-courthouse-mold",
+      "format": "news",
+      "topic": "courts-pretrial",
+      "issue": 7,
+      "date": "2026-11-16",
+      "title": "Mold closes parts of the Androscoggin County Courthouse",
+      "url": "/issue/7#androscoggin-courthouse-mold",
+      "place": "Androscoggin County",
+      "system": "county",
+      "facilities": [],
+      "bills": [],
+      "record": "https://www.courts.maine.gov/news/article.html?id=13368575",
+      "summary": "Environmental testing at the Androscoggin County Courthouse, done after concerns were raised about the building’s condition, found elevated levels of mold in some areas, the Judicial Branch said Nov. 16."
+    },
+    {
+      "id": "kingdom-notice-compliance",
+      "format": "document",
+      "topic": "health-treatment",
+      "topic_note": "Tagged to Petersburg, as in Issue № 2, because the class covers people held there. The Nov. 13 notice of compliance does not name Petersburg.",
+      "issue": 7,
+      "date": "2026-11-13",
+      "title": "Justice Department says every class member was given the class notice by Nov. 6",
+      "url": "/issue/7#kingdom-notice-compliance",
+      "place": "Federal Bureau of Prisons",
+      "system": "federal",
+      "facilities": [
+        "fcc-petersburg"
+      ],
+      "bills": [],
+      "record": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.278186/gov.uscourts.dcd.278186.276.0.pdf",
+      "summary": "In a notice of compliance filed Nov. 13, Justice Department lawyers told Judge Royce C. Lamberth that the government had provided copies of the English and Spanish versions of the class notice “to all class members, as of November 6, 2026.”"
+    },
+    {
+      "id": "foster-good-samaritan",
+      "format": "document",
+      "topic": "law-policy",
+      "topic_note": "Coin flip with Courts and Pretrial: a ruling on the burden a defendant carries to claim immunity under the overdose law.",
+      "issue": 7,
+      "date": "2026-11-12",
+      "title": "Law Court sets out the defendant’s burden for Good Samaritan overdose immunity",
+      "url": "/issue/7#foster-good-samaritan",
+      "place": "Kennebec County",
+      "system": "state",
+      "facilities": [],
+      "bills": [],
+      "record": "https://www.courts.maine.gov/courts/sjc/lawcourt/2026/26me108.pdf",
+      "summary": "The Maine Supreme Judicial Court held that a defendant who seeks immunity under Maine’s Good Samaritan statute, 17-A M.R.S. § 1111-B, must first present prima facie evidence, putting in evidence on every element of proof of immunity, before the burden shifts to the State."
+    },
+    {
+      "id": "remote-child-testimony",
+      "format": "document",
+      "topic": "courts-pretrial",
+      "topic_note": "The case name is left off the Ledger’s page on purpose: the opinion (para. 3) describes a family relationship between the defendant and the child.",
+      "issue": 7,
+      "date": "2026-11-10",
+      "title": "Law Court upholds a child’s testimony by video",
+      "url": "/issue/7#remote-child-testimony",
+      "place": "Washington County",
+      "system": "state",
+      "facilities": [],
+      "bills": [],
+      "record": "https://courts.maine.gov/courts/sjc/lawcourt/2026/26me107.pdf",
+      "summary": "The Maine Supreme Judicial Court affirmed a conviction for gross sexual assault of a child under the age of twelve at a trial where the child victim testified remotely via Zoom under 15 M.R.S. § 1321."
     }
   ],
   "topics": [
