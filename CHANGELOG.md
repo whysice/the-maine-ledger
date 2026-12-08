@@ -18,6 +18,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Issue № 9 (week of Nov 30, 2026).
 - Issue № 10 (week of Dec 7, 2026).
 
+### Fixed
+
+- Issue № 7: a label in the What changed panel no longer runs into the text beside it.
+
 ## [0.1.0] - 2026-11-09
 
 The first numbered version. It covers the site as it stood on this date. Changes made before this date were not tracked by version.
