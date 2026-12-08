@@ -82,6 +82,12 @@
           "value": "$91 million to $112 million",
           "note": "Justice Planners, June 2025",
           "source": "/aroostook-jail#s5"
+        },
+        {
+          "label": "Jail fund, fiscal 2026 result",
+          "value": "$337,166 surplus",
+          "note": "Commissioners’ minutes of Sept. 16, 2026, for the fiscal year ending June 30, 2026; the minutes do not say how it was calculated",
+          "source": "/issue/4#aroostook-jail-fund-surplus"
         }
       ],
       "next": {
@@ -168,8 +174,8 @@
         }
       ],
       "next": {
-        "what": "The Supreme Court is considering the government’s application to lift the order that keeps gender-affirming care in place (No. 26A416).",
-        "source": "/petersburg#s5"
+        "what": "The Supreme Court denied the stay Oct. 21. A D.C. Circuit order cited in the plaintiffs’ Oct. 8 opposition set the appeal in No. 26-5236 to be fully briefed by Dec. 23.",
+        "source": "/issue/4#kingdom-stay-denied"
       },
       "decides": [
         {
@@ -240,6 +246,10 @@
     "3": {
       "published": "2026-12-08",
       "title": "Issue № 3"
+    },
+    "4": {
+      "published": "2026-12-08",
+      "title": "Issue № 4"
     }
   },
   "items": [
@@ -479,6 +489,76 @@
       "due": true,
       "record": "https://www.supremecourt.gov/DocketPDF/26/26A416/428868/20261008145929279_2026.10.08%20Respondents%20Opposition%20to%20Stay%20Application%20-%20Trump%20v.%20Kingdom%2026A416.pdf",
       "summary": "The class’s Oct. 8 brief opposing the government’s application to the Supreme Court for a stay cites a D.C. Circuit order of Sept. 22 under which the government’s appeal, No. 26-5236, is to be fully briefed by Dec. 23."
+    },
+    {
+      "id": "parole-commission-sccp-data",
+      "format": "data",
+      "topic": "release-reentry",
+      "topic_note": "The sheet lists the four facilities only by the abbreviations MVCF, MCC, BCF and SMWRC; no opened record spells them out. The body labels the expansion as the Ledger’s reading. Mountain View and Bolduc have no facility in ledger.json yet.",
+      "issue": 4,
+      "date": "2026-10-26",
+      "title": "81 residents eligible for community confinement chose not to apply, a four-facility sample found",
+      "url": "/issue/4#parole-commission-sccp-data",
+      "place": "State House",
+      "system": "state",
+      "facilities": [
+        "maine-correctional-center",
+        "southern-maine-womens-reentry-center"
+      ],
+      "bills": [],
+      "record": "https://www.legislature.maine.gov/doc/12750",
+      "summary": "A Department of Corrections data sheet from Acting Commissioner Anthony Cantillo is in the materials for the Oct. 26 meeting of the Commission to Examine the Intersection of Parole and Current Sentencing Practices."
+    },
+    {
+      "id": "kingdom-stay-denied",
+      "format": "document",
+      "topic": "health-treatment",
+      "topic_note": "Tagged to Petersburg because the class covers people held there. The docket, the two orders and the opposition do not name Petersburg.",
+      "issue": 4,
+      "date": "2026-10-21",
+      "title": "Supreme Court leaves the care order in place",
+      "url": "/issue/4#kingdom-stay-denied",
+      "place": "Supreme Court",
+      "system": "federal",
+      "facilities": [
+        "fcc-petersburg"
+      ],
+      "bills": [],
+      "record": "https://www.supremecourt.gov/docket/docketfiles/html/public/26a416.html",
+      "summary": "The Supreme Court on Oct. 21 denied the defendants’ application in Kingdom v. Trump for a stay of the order that keeps gender-affirming care in place for people in Bureau of Prisons custody who have a gender dysphoria diagnosis (No. 26A416)."
+    },
+    {
+      "id": "aroostook-jail-fund-surplus",
+      "format": "document",
+      "topic": "money-contracts",
+      "issue": 4,
+      "date": "2026-09-16",
+      "title": "Aroostook’s jail fund closed fiscal 2026 with a $337,166 surplus",
+      "url": "/issue/4#aroostook-jail-fund-surplus",
+      "place": "Aroostook County",
+      "system": "county",
+      "facilities": [
+        "aroostook-county-jail"
+      ],
+      "bills": [],
+      "record": "https://aroostook.me.us/pdfs/2026-10-21-sinclair-packet/",
+      "summary": "The minutes of the Aroostook County Commissioners’ Sept. 16 meeting record the financial reports for the fiscal year ending June 30, 2026: the General Fund closing with a $1.66 million surplus and the Jail Fund with “a $337,166 surplus.”"
+    },
+    {
+      "id": "parole-report-due",
+      "format": "news",
+      "topic": "law-policy",
+      "issue": 4,
+      "date": "2026-11-04",
+      "title": "The parole commission’s report was due Nov. 4",
+      "url": "/issue/4#parole-report-due",
+      "place": "State House",
+      "system": "supervision",
+      "facilities": [],
+      "bills": [],
+      "due": true,
+      "record": "https://legislature.maine.gov/doc/12696",
+      "summary": "The resolve that created the Commission to Examine the Intersection of Parole and Current Sentencing Practices says that “no later than November 4, 2026, the commission shall submit a report” of its findings and recommendations, including suggested legislation, to the joint standing committee that has jurisdiction over judiciary matters."
     }
   ],
   "topics": [

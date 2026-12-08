@@ -10,6 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 - Issue № 2 (week of Oct 12, 2026).
 - Issue № 3 (week of Oct 19, 2026).
+- Issue № 4 (week of Oct 26, 2026).
 
 ## [0.1.0] - 2026-11-09
 
