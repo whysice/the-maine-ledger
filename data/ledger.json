@@ -186,8 +186,8 @@
         }
       ],
       "next": {
-        "what": "The Supreme Court denied the stay Oct. 21. A D.C. Circuit order cited in the plaintiffs’ Oct. 8 opposition set the appeal in No. 26-5236 to be fully briefed by Dec. 23.",
-        "source": "/issue/4#kingdom-stay-denied"
+        "what": "The plaintiffs’ Nov. 19 motion says the order keeping gender-affirming care in place expires Dec. 14; it asks the judge to renew it from Dec. 15, 2026, to March 15, 2027.",
+        "source": "/issue/8#kingdom-renewal-motion"
       },
       "decides": [
         {
@@ -274,6 +274,10 @@
     "7": {
       "published": "2026-12-08",
       "title": "Issue № 7"
+    },
+    "8": {
+      "published": "2026-12-08",
+      "title": "Issue № 8"
     }
   },
   "items": [
@@ -747,6 +751,123 @@
       "bills": [],
       "record": "https://courts.maine.gov/courts/sjc/lawcourt/2026/26me107.pdf",
       "summary": "The Maine Supreme Judicial Court affirmed a conviction for gross sexual assault of a child under the age of twelve at a trial where the child victim testified remotely via Zoom under 15 M.R.S. § 1321."
+    },
+    {
+      "id": "kingdom-renewal-motion",
+      "format": "document",
+      "topic": "health-treatment",
+      "topic_note": "Tagged to FCC Petersburg as in Issue № 2. The motion and the proposed order do not name Petersburg.",
+      "issue": 8,
+      "date": "2026-11-19",
+      "title": "Plaintiffs ask the judge to renew the care order, which they say expires Dec. 14",
+      "url": "/issue/8#kingdom-renewal-motion",
+      "place": "Federal Bureau of Prisons",
+      "system": "federal",
+      "facilities": [
+        "fcc-petersburg"
+      ],
+      "bills": [],
+      "record": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.278186/gov.uscourts.dcd.278186.279.0.pdf",
+      "summary": "On Nov. 19 the plaintiffs in the class action over the Bureau of Prisons’ gender-affirming care policy asked Judge Royce C. Lamberth to renew the preliminary injunction for 90 days, from Dec. 15, 2026, to March 15, 2027, writing that the current one “expires on December 14, 2026.”"
+    },
+    {
+      "id": "reardon-deferred-disposition",
+      "format": "document",
+      "topic": "courts-pretrial",
+      "issue": 8,
+      "date": "2026-11-19",
+      "title": "No appeal from a deferred disposition when the court finds the lapse excusable",
+      "url": "/issue/8#reardon-deferred-disposition",
+      "place": "Piscataquis County",
+      "system": "supervision",
+      "facilities": [],
+      "bills": [],
+      "record": "https://courts.maine.gov/courts/sjc/lawcourt/2026/26me109.pdf",
+      "summary": "The Maine Supreme Judicial Court dismissed Ryan P. Reardon’s appeal from a domestic violence assault conviction entered at the end of a deferred disposition."
+    },
+    {
+      "id": "parole-nov18-meeting",
+      "format": "news",
+      "topic": "law-policy",
+      "issue": 8,
+      "date": "2026-11-18",
+      "title": "Parole commission lists a Nov. 18 meeting, two weeks after its report was due",
+      "url": "/issue/8#parole-nov18-meeting",
+      "place": "State House",
+      "system": "supervision",
+      "facilities": [],
+      "bills": [],
+      "record": "https://legislature.maine.gov/intersection-of-parole-and-current-sentencing-practices-commission",
+      "summary": "The page of the Commission to Examine the Intersection of Parole and Current Sentencing Practices lists a meeting on Nov. 18 at 9 a.m. in State House Room 438."
+    },
+    {
+      "id": "aroostook-state-payment",
+      "format": "data",
+      "topic": "money-contracts",
+      "issue": 8,
+      "date": "2026-11-18",
+      "title": "Aroostook receives the fiscal year’s first state payment for the jail, $307,725.25",
+      "url": "/issue/8#aroostook-state-payment",
+      "place": "Aroostook County",
+      "system": "county",
+      "facilities": [
+        "aroostook-county-jail"
+      ],
+      "bills": [],
+      "record": "https://aroostook.me.us/pdfs/2026-11-18-houlton-packet/",
+      "summary": "The quarterly financial summary in the Aroostook County Commissioners’ Nov. 18 packet, covering July to September 2026, says the jail fund’s departmental revenue for the first quarter reports only supervision fees."
+    },
+    {
+      "id": "kennebec-boarders-nov",
+      "format": "data",
+      "topic": "operations-daily-life",
+      "issue": 8,
+      "date": "2026-11-17",
+      "title": "Kennebec’s jail held 152 people, seven of them boarded from three other counties",
+      "url": "/issue/8#kennebec-boarders-nov",
+      "place": "Kennebec County",
+      "system": "county",
+      "facilities": [
+        "kennebec-county-correctional-facility"
+      ],
+      "bills": [],
+      "record": "https://kennebec.gov/documents/commissioners/minutes/2026-11-17-Minutes.pdf",
+      "summary": "The jail administrator’s report in the Kennebec County Commissioners’ Nov. 17 minutes gives the current population as 152, including seven boarders from Oxford, Penobscot and Cumberland counties."
+    },
+    {
+      "id": "kingdom-pi-expires",
+      "format": "document",
+      "topic": "health-treatment",
+      "topic_note": "Tagged to FCC Petersburg as in Issue № 2. The motion and the proposed order do not name Petersburg.",
+      "issue": 8,
+      "date": "2026-12-14",
+      "title": "Federal care order expires Dec. 14 unless renewed, plaintiffs say",
+      "url": "/issue/8#kingdom-pi-expires",
+      "place": "U.S. District Court, D.C.",
+      "system": "federal",
+      "facilities": [
+        "fcc-petersburg"
+      ],
+      "bills": [],
+      "due": true,
+      "record": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.278186/gov.uscourts.dcd.278186.279.0.pdf",
+      "summary": "The plaintiffs’ Nov. 19 motion says the preliminary injunction keeping gender-affirming care in place for the class “expires on December 14, 2026,” and asks Judge Lamberth to renew it from Dec. 15."
+    },
+    {
+      "id": "screening-bypass-ends",
+      "format": "news",
+      "topic": "courts-pretrial",
+      "issue": 8,
+      "date": "2027-01-01",
+      "title": "Attorneys lose the courthouse screening bypass",
+      "url": "/issue/8#screening-bypass-ends",
+      "place": "Statewide",
+      "system": "state",
+      "facilities": [],
+      "bills": [],
+      "due": true,
+      "record": "https://www.courts.maine.gov/news/article.html?id=13368580",
+      "summary": "The Judicial Branch said Nov. 17 that beginning Jan. 1, 2027, attorneys entering state courthouses will no longer be able to bypass security screening."
     }
   ],
   "topics": [
