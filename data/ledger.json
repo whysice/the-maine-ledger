@@ -171,6 +171,18 @@
           "value": "3 in six weeks",
           "note": "May 15 to June 27, 2026; no cause given",
           "source": "/petersburg#s7"
+        },
+        {
+          "label": "Transgender or intersex, 2026 audit",
+          "value": "Not Tracked",
+          "note": "PREA audit dated Sept. 29, 2026, posted Nov. 6; the audit says its transgender statistics cover only people diagnosed with gender dysphoria",
+          "source": "/issue/6#petersburg-prea-audit"
+        },
+        {
+          "label": "Sexual abuse allegations, 12 months",
+          "value": "39",
+          "note": "PREA audit dated Sept. 29, 2026: 32 inmate-on-inmate, 7 staff-on-inmate; 2 substantiated, 29 unsubstantiated, 8 unfounded",
+          "source": "/issue/6#petersburg-prea-audit"
         }
       ],
       "next": {
@@ -254,6 +266,10 @@
     "5": {
       "published": "2026-12-08",
       "title": "Issue № 5"
+    },
+    "6": {
+      "published": "2026-12-08",
+      "title": "Issue № 6"
     }
   },
   "items": [
@@ -594,6 +610,56 @@
       "bills": [],
       "record": "https://courts.maine.gov/courts/sjc/lawcourt/2026/26me104.pdf",
       "summary": "The Maine Supreme Judicial Court affirmed Devon M. Stewart’s conviction of one count of gross sexual assault, a Class A crime, after a jury trial in Somerset County, and vacated his sentence."
+    },
+    {
+      "id": "petersburg-prea-audit",
+      "format": "document",
+      "topic": "conditions-safety",
+      "issue": 6,
+      "date": "2026-11-06",
+      "title": "Petersburg audit lists 39 sexual abuse allegations and enters “Not Tracked” for its transgender count",
+      "url": "/issue/6#petersburg-prea-audit",
+      "place": "Federal Bureau of Prisons",
+      "system": "federal",
+      "facilities": [
+        "fcc-petersburg"
+      ],
+      "bills": [],
+      "record": "https://www.bop.gov/locations/institutions/pet/pex_prea.pdf?v=1.0.3",
+      "summary": "A Prison Rape Elimination Act audit of FCC Petersburg, dated Sept. 29, was posted on the Bureau of Prisons’ site on Nov. 6."
+    },
+    {
+      "id": "parole-report-not-posted",
+      "format": "news",
+      "topic": "law-policy",
+      "issue": 6,
+      "date": "2026-11-04",
+      "title": "Parole commission’s report was due Nov. 4; its page lists none as of Dec. 8",
+      "url": "/issue/6#parole-report-not-posted",
+      "place": "State House",
+      "system": "supervision",
+      "facilities": [],
+      "bills": [],
+      "record": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1300&item=9&snum=132",
+      "summary": "The resolve that created the Commission to Examine the Intersection of Parole and Current Sentencing Practices required it to submit a report with its findings and recommendations, including suggested legislation, “no later than November 4, 2026” to the legislative committee with jurisdiction over judiciary matters."
+    },
+    {
+      "id": "kennebec-cps-contract",
+      "format": "document",
+      "topic": "health-treatment",
+      "topic_note": "Coin flip with Money and Contracts: a contract, filed under the care it buys.",
+      "issue": 6,
+      "date": "2026-11-03",
+      "title": "Kennebec commissioners vote to move forward with a one-year renewal of the jail’s medical contract; the minutes give no price",
+      "url": "/issue/6#kennebec-cps-contract",
+      "place": "Kennebec County",
+      "system": "county",
+      "facilities": [
+        "kennebec-county-correctional-facility"
+      ],
+      "bills": [],
+      "record": "https://kennebec.gov/documents/commissioners/minutes/2026-11-03-Minutes.pdf",
+      "summary": "On Nov. 3 the Kennebec County Commissioners approved, 3-0, a motion to move forward with a one-year renewal with CPS for the correctional facility’s medical and mental health contract."
     }
   ],
   "topics": [
