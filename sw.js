@@ -1,4 +1,4 @@
-const CACHE = 'maine-ledger-v17';
+const CACHE = 'maine-ledger-v18';
 const BASE = self.registration.scope;
 const R = p => new URL(p, BASE).href;
 const PRECACHE = ['./', 'index.html', 'archive.html', 'aroostook-jail.html', 'petersburg.html', 'doctalk.html', 'listen.js', 'story-print.html', 'about.html', 'topics.html', 'facilities.html', 'ledger.css', 'theme.js', 'whysice-motion.css', 'whysice-motion.js', 'offline.html', 'assets/icon-192.png', 'assets/icon-512.png', 'manifest.webmanifest'].map(R);

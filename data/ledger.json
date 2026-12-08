@@ -236,6 +236,10 @@
     "2": {
       "published": "2026-12-08",
       "title": "Issue № 2"
+    },
+    "3": {
+      "published": "2026-12-08",
+      "title": "Issue № 3"
     }
   },
   "items": [
@@ -425,6 +429,56 @@
       "due": true,
       "record": "https://www.courts.maine.gov/news/article.html?id=13363819",
       "summary": "The Judicial Branch said Oct. 9 that the District and Superior Courts in Lincoln, Knox, Sagadahoc and Waldo counties would move from paper to electronic filing on Dec. 7, for all case types in the four counties’ Unified Criminal Dockets and Superior Courts and in the Belfast, Rockland, West Bath and Wiscasset District Courts."
+    },
+    {
+      "id": "berlin-oig-inspection",
+      "format": "investigation",
+      "topic": "conditions-safety",
+      "topic_note": "Health and Treatment also fits: the medical delays lead the entry, and the report also covers staffing, contraband and the prison’s infrastructure.",
+      "issue": 3,
+      "date": "2026-10-15",
+      "title": "Inspector general finds medical care delays at FCI Berlin in New Hampshire",
+      "url": "/issue/3#berlin-oig-inspection",
+      "place": "Berlin, N.H.",
+      "system": "federal",
+      "facilities": [],
+      "bills": [],
+      "record": "https://oig.justice.gov/reports/inspection-federal-bureau-prisons-federal-correctional-institution-berlin",
+      "summary": "The Justice Department’s inspector general reported Oct. 15 on an unannounced January inspection of FCI Berlin in New Hampshire."
+    },
+    {
+      "id": "carswell-unit-doe",
+      "format": "document",
+      "topic": "conditions-safety",
+      "issue": 3,
+      "date": "2026-10-14",
+      "title": "Judge denies a stay and gives the government until Oct. 19 in the FMC Carswell unit case",
+      "url": "/issue/3#carswell-unit-doe",
+      "place": "Federal Bureau of Prisons",
+      "system": "federal",
+      "facilities": [],
+      "bills": [],
+      "record": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.276959/gov.uscourts.dcd.276959.251.0.pdf",
+      "summary": "A case in federal court in the District of Columbia, Doe v. Blanche, challenges the transfer of transgender women in federal custody to men’s facilities."
+    },
+    {
+      "id": "kingdom-appeal-briefing",
+      "format": "document",
+      "topic": "health-treatment",
+      "topic_note": "Tagged to Petersburg because the class covers everyone in Bureau of Prisons custody with gender dysphoria. The Oct. 8 brief does not name Petersburg.",
+      "issue": 3,
+      "date": "2026-12-23",
+      "title": "Government’s appeal of the gender dysphoria care order is to be fully briefed",
+      "url": "/issue/3#kingdom-appeal-briefing",
+      "place": "U.S. Court of Appeals, D.C. Circuit",
+      "system": "federal",
+      "facilities": [
+        "fcc-petersburg"
+      ],
+      "bills": [],
+      "due": true,
+      "record": "https://www.supremecourt.gov/DocketPDF/26/26A416/428868/20261008145929279_2026.10.08%20Respondents%20Opposition%20to%20Stay%20Application%20-%20Trump%20v.%20Kingdom%2026A416.pdf",
+      "summary": "The class’s Oct. 8 brief opposing the government’s application to the Supreme Court for a stay cites a D.C. Circuit order of Sept. 22 under which the government’s appeal, No. 26-5236, is to be fully briefed by Dec. 23."
     }
   ],
   "topics": [
