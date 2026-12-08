@@ -250,6 +250,10 @@
     "4": {
       "published": "2026-12-08",
       "title": "Issue № 4"
+    },
+    "5": {
+      "published": "2026-12-08",
+      "title": "Issue № 5"
     }
   },
   "items": [
@@ -559,6 +563,37 @@
       "due": true,
       "record": "https://legislature.maine.gov/doc/12696",
       "summary": "The resolve that created the Commission to Examine the Intersection of Parole and Current Sentencing Practices says that “no later than November 4, 2026, the commission shall submit a report” of its findings and recommendations, including suggested legislation, to the joint standing committee that has jurisdiction over judiciary matters."
+    },
+    {
+      "id": "parole-vote-agenda",
+      "format": "document",
+      "topic": "law-policy",
+      "issue": 5,
+      "date": "2026-10-29",
+      "title": "Parole commission’s Oct. 29 agenda lists voting on recommendations, six days before its report was due",
+      "url": "/issue/5#parole-vote-agenda",
+      "place": "State House",
+      "system": "supervision",
+      "facilities": [],
+      "bills": [],
+      "record": "https://legislature.maine.gov/doc/12781",
+      "summary": "The agenda for the Oct. 29 meeting of the Commission to Examine the Intersection of Parole and Current Sentencing Practices lists “Discussion and voting on recommendations.”"
+    },
+    {
+      "id": "stewart-probation-term",
+      "format": "document",
+      "topic": "courts-pretrial",
+      "topic_note": "Sentencing ruling; filed with courts rather than Law and Policy because it decides one case, not a policy.",
+      "issue": 5,
+      "date": "2026-10-27",
+      "title": "Law Court vacates a sentence whose six years of probation exceeded the 4-year limit for a Class A crime",
+      "url": "/issue/5#stewart-probation-term",
+      "place": "Somerset County",
+      "system": "supervision",
+      "facilities": [],
+      "bills": [],
+      "record": "https://courts.maine.gov/courts/sjc/lawcourt/2026/26me104.pdf",
+      "summary": "The Maine Supreme Judicial Court affirmed Devon M. Stewart’s conviction of one count of gross sexual assault, a Class A crime, after a jury trial in Somerset County, and vacated his sentence."
     }
   ],
   "topics": [
