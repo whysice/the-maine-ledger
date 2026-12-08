@@ -21,6 +21,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ### Fixed
 
 - Issue № 7: a label in the What changed panel no longer runs into the text beside it.
+- Issues № 6 and № 9, the Aroostook County Jail page and one data note: wording that said more than the cited record supports is corrected.
 
 ## [0.1.0] - 2026-11-09
 
