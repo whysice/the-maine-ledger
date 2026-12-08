@@ -14,6 +14,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Issue № 5 (week of Nov 2, 2026).
 - Issue № 6 (week of Nov 9, 2026).
 - Issue № 7 (week of Nov 16, 2026).
+- Issue № 8 (week of Nov 23, 2026).
 
 ## [0.1.0] - 2026-11-09
 
