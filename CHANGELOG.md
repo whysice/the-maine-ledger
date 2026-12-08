@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Added
+
+- Issue № 2 (week of Oct 12, 2026).
+
 ## [0.1.0] - 2026-11-09
 
 The first numbered version. It covers the site as it stood on this date. Changes made before this date were not tracked by version.

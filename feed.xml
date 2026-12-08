@@ -6,7 +6,31 @@
 <atom:link href="https://maineledger.netlify.app/feed.xml" rel="self" type="application/rss+xml" />
 <description>Jails, prisons and courts, by the record. An independent weekly brief on Maine’s county jails, state prisons and criminal courts.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 09 Oct 2026 12:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
+<item>
+<title>Kennebec’s jail held 138 people, five of them boarded from Penobscot</title>
+<link>https://maineledger.netlify.app/issue/2#kennebec-boarders-oct</link>
+<guid isPermaLink="true">https://maineledger.netlify.app/issue/2#kennebec-boarders-oct</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+<category>Operations and Daily Life</category>
+<description>The jail administrator’s report in the Kennebec County Commissioners’ Oct. 6 minutes gives the current population as 138, including five boarders from Penobscot County. Record: https://kennebec.gov/documents/commissioners/minutes/2026-10-06-Minutes.pdf</description>
+</item>
+<item>
+<title>Class counsel take up prisoners’ own filings to the judge in the gender-affirming care case</title>
+<link>https://maineledger.netlify.app/issue/2#kingdom-prisoner-letters</link>
+<guid isPermaLink="true">https://maineledger.netlify.app/issue/2#kingdom-prisoner-letters</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+<category>Health and Treatment</category>
+<description>Members of the class and others have been writing directly to the court in the class action over the Bureau of Prisons’ gender-affirming care policy. Record: https://storage.courtlistener.com/recap/gov.uscourts.dcd.278186/gov.uscourts.dcd.278186.263.0.pdf</description>
+</item>
+<item>
+<title>Federal approval lets MaineCare cover care before release from jail or prison</title>
+<link>https://maineledger.netlify.app/issue/2#mainecare-reentry-waiver</link>
+<guid isPermaLink="true">https://maineledger.netlify.app/issue/2#mainecare-reentry-waiver</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+<category>Health and Treatment</category>
+<description>Federal Medicaid officials approved Maine’s waiver letting MaineCare cover certain services for eligible people for up to 60 days before their expected release from a jail or prison. Record: https://www.medicaid.gov/medicaid/section-1115-demonstrations/downloads/me-WPC-1115-waiver-09252026.pdf</description>
+</item>
 <item>
 <title>DOCTalk archive log: Windham women and Aroostook County Jail</title>
 <link>https://maineledger.netlify.app/doctalk</link>
